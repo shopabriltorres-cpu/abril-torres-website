@@ -1,0 +1,97 @@
+/* Inria Serif Font Family */
+@font-face {
+  font-family: 'Inria Serif';
+  src: url('/fonts/InriaSerif-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inria Serif';
+  src: url('/fonts/InriaSerif-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inria Serif';
+  src: url('/fonts/InriaSerif-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inria Serif';
+  src: url('/fonts/InriaSerif-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inria Serif';
+  src: url('/fonts/InriaSerif-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inria Serif';
+  src: url('/fonts/InriaSerif-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@import 'tailwindcss';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Abril Torres brand colors */
+  --background: #f2efe4; /* Cream background */
+  --foreground: #591b20; /* Dark burgundy text */
+  --card: #ffffff;
+  --card-foreground: #591b20;
+  --primary: #732229; /* Primary burgundy */
+  --primary-foreground: #f2efe4;
+  --secondary: #d9c9c7; /* Dusty rose */
+  --secondary-foreground: #591b20;
+  --muted: #d9c9c7;
+  --muted-foreground: #a67676; /* Muted rose */
+  --accent: #a67676;
+  --accent-foreground: #f2efe4;
+  --border: #d9c9c7;
+  --ring: #732229;
+}
+
+@theme inline {
+  --font-sans: 'Inria Serif', 'Georgia', 'serif';
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
